@@ -1,0 +1,69 @@
+
+    body {
+        font-size: large;
+        font-family: Garamond;
+        background-color: #ffff;
+        color: #ffff;
+        margin: 0;
+        padding: 0px;
+        text-align: center;
+    }
+
+    header {
+        background-color: #a9b79e;
+        padding: 30px;
+        margin-bottom: 30px;
+    }
+
+    h1 {
+        font-size: xx-large;
+        font-family: Didot;
+        color: #ffff;
+        font-size: 40px;
+    }
+
+    h2 {
+        color: #ffff;
+        margin-bottom: 30px;
+    }
+
+    #galeria h2, h3{
+        color: #c25848;
+    }
+
+    #sobre {
+        background-color: #e7dec3;
+        padding: 30px;
+        margin-bottom: 40px;
+        border: 2px solid #dba887;
+    }
+
+    #galeria {
+        margin-bottom: 40px;
+    }
+    
+    .foto {
+        background-color: #e7dec3;
+        border: 3px solid #dba887;
+        margin: 20px;
+        padding: 20px;
+        display: inline-block;
+        width: 250px;
+        height: 300px;
+        vertical-align: top;
+    }
+
+   .foto img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;       
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    footer {
+        background-color: #c25848;
+        color: #ffff;
+        padding: 20px;
+        margin-top: 40px;
+    }
